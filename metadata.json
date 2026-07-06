@@ -1,0 +1,6 @@
+{
+  "name": "Video Linker",
+  "description": "Generate and preview native responsive HTML video iframe embeds for YouTube, Instagram, and TikTok with a highly configured native WebView.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
